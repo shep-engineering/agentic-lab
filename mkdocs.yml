@@ -1,0 +1,61 @@
+site_name: Agentic Lab
+site_description: Two-agent LangGraph workflow with 3-tier model routing
+site_author: shep-engineering
+
+dev_addr: 127.0.0.1:8200
+
+theme:
+  name: material
+  palette:
+    - scheme: slate
+      primary: deep purple
+      accent: cyan
+      toggle:
+        icon: material/brightness-4
+        name: Switch to light mode
+    - scheme: default
+      primary: deep purple
+      accent: cyan
+      toggle:
+        icon: material/brightness-7
+        name: Switch to dark mode
+  features:
+    - navigation.sections
+    - navigation.expand
+    - content.code.copy
+    - search.highlight
+
+nav:
+  - Home: index.md
+  - Getting Started:
+    - Installation: getting-started/installation.md
+    - Configuration: getting-started/configuration.md
+    - First Run: getting-started/first-run.md
+  - Architecture:
+    - Overview: architecture/overview.md
+    - Model Routing: architecture/model-routing.md
+    - Open Brain Integration: architecture/open-brain.md
+    - LangGraph Workflow: architecture/langgraph.md
+  - Guides:
+    - Cost Management: guides/cost-management.md
+    - Adding New Agents: guides/adding-agents.md
+    - Tuning Thresholds: guides/tuning-thresholds.md
+  - Reference:
+    - Environment Variables: reference/env-vars.md
+    - API: reference/api.md
+  - Changelog: changelog.md
+
+markdown_extensions:
+  - pymdownx.highlight:
+      anchor_linenums: true
+  - pymdownx.superfences:
+      custom_fences:
+        - name: mermaid
+          class: mermaid
+          format: !!python/name:pymdownx.superfences.fence_code_format
+  - pymdownx.tabbed:
+      alternate_style: true
+  - admonition
+  - tables
+  - attr_list
+  - def_list
